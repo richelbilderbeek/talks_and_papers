@@ -25,6 +25,7 @@ Date       |Type        |Title                                                  
 2023-04-14 |Talk        |[Open Science and some of its problems](#open-science-and-some-of-its-problems-2023-04-14)               |Open Science Uppsala
 2023-01-29 |Talk        |[Open Science and scientists being humans](#open-science-and-scientists-being-humans-2023-01-29)         |Science Fika
 2020-09-18 |Defense     |[PhD defense](#phd-defense-2020-09-18)                                                                   |University of Groningen
+2018-11    |Lecture     |[babette](#babette-2018-11)                                                                              |.
 
 <!-- markdownlint-enable MD013 -->
 
@@ -144,6 +145,13 @@ The defense of my PhD thesis
 
 - [GitHub repository](https://github.com/richelbilderbeek/phd_defense)
 - [Video](https://youtu.be/P4dOkJPo5WI)
+
+### babette (2018-11)
+
+A lecture about [babette](https://docs.ropensci.org/babette/),
+the R package to do a full BEAST2 workflow from R.
+
+- [The babette paper](papers.md#babette-beauti-2-beast2-and-tracer-for-r-2018)
 
 ## Posters
 
