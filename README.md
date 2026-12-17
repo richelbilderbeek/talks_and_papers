@@ -1,2 +1,16 @@
 # talks_and_papers
-My talks and papers
+
+[![Create the Zensical website](https://github.com/richelbilderbeek/talks_and_papers/actions/workflows/create_zensical_website.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/talks_and_papers/actions/workflows/create_zensical_website.yaml)
+
+My talks and papers.
+
+- [Go to the nicely rendered site](https://richelbilderbeek.github.io/talks_and_papers/)
+
+The source of the website is in the [`docs`](docs) folder,
+with the start page at [`docs/README.md`](docs/README.md).
+
+To view the website locally, run:
+
+```bash
+./scripts/deploy_zensical_website_locally.sh
+```
