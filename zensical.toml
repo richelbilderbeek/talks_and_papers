@@ -13,7 +13,8 @@ nav = [
   { "Start" = "README.md"},
   { "Papers" = "papers.md"},
   { "Talks and posters" = "talks.md"},
-  { "Other writing" = "other_writing.md"}
+  { "Other writing" = "other_writing.md"},
+  { "About me" = "about_me.md" },
 ]
 
 [project.theme]
