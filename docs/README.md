@@ -1,6 +1,8 @@
 # Talks and papers
 
-This is Richèl Bilderbeek's collection of talks, papers,
+This is
+[Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/)'s
+collection of talks, papers,
 posters and other writing.
 Libraries and packages can be found at
 [my libraries and packages page](https://richelbilderbeek.github.io/libraries_and_packages/).
