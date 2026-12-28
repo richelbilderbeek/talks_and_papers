@@ -2,7 +2,8 @@
 
 [![Create the Zensical website](https://github.com/richelbilderbeek/talks_and_papers/actions/workflows/create_zensical_website.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/talks_and_papers/actions/workflows/create_zensical_website.yaml)
 
-My talks and papers.
+My talks and other writing.
+My papers are at [my research website](https://richelbilderbeek.github.io/research/).
 
 - [Go to the nicely rendered site](https://richelbilderbeek.github.io/talks_and_papers/)
 

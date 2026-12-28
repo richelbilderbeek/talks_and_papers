@@ -1,5 +1,5 @@
 [project]
-site_name = "Richèl Bilderbeek's talks and papers"
+site_name = "Richèl Bilderbeek's talks and other writing"
 site_url = "https://richelbilderbeek.github.io/talks_and_papers/"
 repo_url = "https://github.com/richelbilderbeek/talks_and_papers"
 edit_uri = "blob/main/docs/"

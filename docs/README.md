@@ -1,4 +1,4 @@
-# Talks and papers
+# Talks and other writing
 
 This is
 [Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/)'s
