@@ -2,13 +2,12 @@
 
 This is
 [Richèl Bilderbeek](https://richelbilderbeek.github.io/richelbilderbeek/)'s
-collection of talks, papers,
-posters and other writing.
+collection of talks, posters and other writing.
+My papers, and the talks about my research, can be found at
+[my research website](https://richelbilderbeek.github.io/research/).
 Libraries and packages can be found at
 [my libraries and packages page](https://richelbilderbeek.github.io/libraries_and_packages/).
 
-- [Papers](papers.md): peer-reviewed papers, my PhD thesis,
-  preprints and drafts
 - [Talks and posters](talks.md): presentations, talks and posters
 - [Other writing](other_writing.md): blog posts, articles,
   opinion pieces and interviews

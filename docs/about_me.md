@@ -1,15 +1,13 @@
 # About me
 
-This page is about me as a researcher.
+This page is about me as a speaker and writer.
 See [About](https://richelbilderbeek.github.io/richelbilderbeek/about/)
-for more about me.
+for more about me
+and [my research website](https://richelbilderbeek.github.io/research/about_me/)
+for me as a researcher.
 
-I did my PhD at the University of Groningen,
-with the thesis 'Speciation and the error we make in phylogenetic inference',
-which I defended in 2020.
-My research is about Bayesian phylogenetics and speciation,
-and about immunology, such as which parts of proteins
-the immune system can detect.
+I give talks about, among others, teaching and user documentation,
+and I have written blog posts, articles and opinion pieces.
 
-You can find my [papers](papers.md), my [talks and posters](talks.md)
+You can find my [talks and posters](talks.md)
 and my [other writing](other_writing.md) on this website.

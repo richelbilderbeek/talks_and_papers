@@ -1,5 +1,8 @@
 # Other writing
 
+My blog posts about my research
+are at [my research website](https://richelbilderbeek.github.io/research/other_writing/).
+
 Per category, the newest items are at the top.
 
 ## Opinion pieces
@@ -12,9 +15,6 @@ Drafts of possible opinion pieces, on my teaching website:
 
 - 2023-05-03: [Singularity and complex HPC workflows](https://github.com/richelbilderbeek/singularity_blog_post),
   see also [my blog posts](https://github.com/richelbilderbeek/blog_posts)
-- 2020-12-01: [rOpenSci blog post: Selecting the Best Phylogenetic Evolutionary Model](https://ropensci.org/blog/2020/12/01/mcbette-selecting-the-best-inference-model/)
-- 2020-01-28: [rOpenSci blog post: Call BEAST2 for Bayesian evolutionary analysis from R](https://ropensci.org/blog/2020/01/28/babette/)
-- 2018-06-25: [Methods.blog post: The babette R Package: How to Sooth the Phylogenetic BEAST2](https://methodsblog.wordpress.com/2018/06/25/babette-beast2/)
 - 2017: [Continuous integration with Travis CI](https://arne-mertz.de/2017/04/continuous-integration-travis-ci),
   a guest blog post on [Simplify C++](https://arne-mertz.de/)
 - 2017: [Raising Your Code to Professional Standards](https://github.com/richelbilderbeek/sdj_raising_your_code_to_professional_standards),
