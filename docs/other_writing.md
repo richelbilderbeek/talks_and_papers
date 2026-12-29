@@ -19,6 +19,8 @@ Drafts of possible opinion pieces, on my teaching website:
   a guest blog post on [Simplify C++](https://arne-mertz.de/)
 - 2017: [Raising Your Code to Professional Standards](https://github.com/richelbilderbeek/sdj_raising_your_code_to_professional_standards),
   an article for the (discontinued) SDJournal
+- Around 2010: [C++ articles](cpp_articles/README.md),
+  about C++ Builder, Qt, Boost and Wt
 
 ## Interviews and podcasts
 

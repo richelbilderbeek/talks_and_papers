@@ -23,6 +23,18 @@ nav = [
   { "Start" = "README.md"},
   { "Talks and posters" = "talks.md"},
   { "Other writing" = "other_writing.md"},
+  { "C++ articles" = [
+    "cpp_articles/README.md",
+    { "Comparison of C++ Builder and Qt Creator" = "cpp_articles/compare_cpp_builder_and_qt_creator/README.md"},
+    { "Comparison again" = "cpp_articles/compare_cpp_builder_and_qt_creator_again/README.md"},
+    { "Porting to Qt Creator" = "cpp_articles/from_cpp_builder_to_qt_creator/README.md"},
+    { "From desktop to web application" = "cpp_articles/from_desktop_to_web_application/README.md"},
+    { "Thinking Qt 1" = "cpp_articles/thinking_qt_1/README.md"},
+    { "From Qt signal to Boost signal" = "cpp_articles/from_qt_signal_to_boost_signal/README.md"},
+    { "Comparing shared_ptrs" = "cpp_articles/compare_shared_ptrs/README.md"},
+    { "Wt example 3" = "cpp_articles/wt_example_3/README.md"},
+    { "Wt example 4" = "cpp_articles/wt_example_4/README.md"},
+  ]},
   { "About me" = "about_me.md" },
 ]
 

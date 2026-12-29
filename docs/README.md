@@ -11,6 +11,7 @@ Libraries and packages can be found at
 - [Talks and posters](talks.md): presentations, talks and posters
 - [Other writing](other_writing.md): blog posts, articles,
   opinion pieces and interviews
+- [C++ articles](cpp_articles/README.md): old articles about C++ Builder, Qt, Boost and Wt
 
 Most items have their own GitHub repository,
 with the slides, the code or the text.
