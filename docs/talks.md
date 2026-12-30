@@ -2,6 +2,8 @@
 
 My talks and posters about my research and Open Science
 are at [my research website](https://richelbilderbeek.github.io/research/talks/).
+My older presentations about C++
+are at [C++ presentations](cpp_presentations/README.md).
 
 Per category, the newest items are at the top.
 

@@ -10,6 +10,9 @@ My papers are at [my research website](https://richelbilderbeek.github.io/resear
 The source of the website is in the [`docs`](docs) folder,
 with the start page at [`docs/README.md`](docs/README.md).
 
+The sources of the C++ presentations are in the
+[`cpp_presentations`](cpp_presentations) folder.
+
 To view the website locally, run:
 
 ```bash
