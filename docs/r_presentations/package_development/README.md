@@ -166,7 +166,7 @@ First, we will install the `roxygen2` package.
 
 Click 'Tools | Install packages':
 
-[](InstallPackage.png)
+![](InstallPackages.png)
 
 Then type `roxygen2`:
 
