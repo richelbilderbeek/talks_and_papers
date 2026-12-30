@@ -26,6 +26,12 @@ Drafts of possible opinion pieces, on my teaching website:
 - Around 2010: [C++ articles](cpp_articles/README.md),
   about C++ Builder, Qt, Boost and Wt
 
+## Books
+
+- 2020-2021: [Freediving book](https://github.com/richelbilderbeek/freediving_book),
+  a free and open book about freediving.
+  It is unfinished: there is an introduction and a page on equipment
+
 ## Interviews and podcasts
 
 - 2025-09-09: [EOSC ENTRUST interview](https://github.com/richelbilderbeek/eosc_entrust_interview_20250909)
