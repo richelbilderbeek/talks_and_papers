@@ -20,7 +20,7 @@ Date       | Slides                                                           | 
 ## Articles
 
 - [How to develop an R package](package_development/README.md),
-  with [a video](https://github.com/richelbilderbeek/PresentationsAboutR/blob/master/PackageDevelopment/how_to_create_an_r_package_in_8_mins.mp4)
+  with [a video](https://youtu.be/MoszELQFrvQ)
 - [Testing and mocking in R](https://github.com/richelbilderbeek/testing_and_mocking_in_r)
 
 ## Videos
