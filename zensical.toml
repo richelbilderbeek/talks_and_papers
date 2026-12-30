@@ -24,6 +24,10 @@ nav = [
   { "Talks and posters" = "talks.md"},
   { "Other writing" = "other_writing.md"},
   { "C++ presentations" = "cpp_presentations/README.md"},
+  { "R presentations" = [
+    "r_presentations/README.md",
+    { "How to develop an R package" = "r_presentations/package_development/README.md"},
+  ]},
   { "C++ articles" = [
     "cpp_articles/README.md",
     { "Comparison of C++ Builder and Qt Creator" = "cpp_articles/compare_cpp_builder_and_qt_creator/README.md"},

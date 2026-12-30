@@ -10,6 +10,7 @@ Libraries and packages can be found at
 
 - [Talks and posters](talks.md): presentations, talks and posters
 - [C++ presentations](cpp_presentations/README.md): slides from 2008 to 2017
+- [R presentations](r_presentations/README.md): slides, videos and an article about R
 - [Other writing](other_writing.md): blog posts, articles,
   opinion pieces and interviews
 - [C++ articles](cpp_articles/README.md): old articles about C++ Builder, Qt, Boost and Wt
