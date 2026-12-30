@@ -21,6 +21,7 @@ Date       | Slides                                                           | 
 
 - [How to develop an R package](package_development/README.md),
   with [a video](https://youtu.be/MoszELQFrvQ)
+- [R-CodingStandard](https://github.com/richelbilderbeek/R-CodingStandard): a coding standard for R
 - [Testing and mocking in R](https://github.com/richelbilderbeek/testing_and_mocking_in_r)
 
 ## Videos

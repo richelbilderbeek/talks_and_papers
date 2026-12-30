@@ -19,6 +19,10 @@ Drafts of possible opinion pieces, on my teaching website:
   a guest blog post on [Simplify C++](https://arne-mertz.de/)
 - 2017: [Raising Your Code to Professional Standards](https://github.com/richelbilderbeek/sdj_raising_your_code_to_professional_standards),
   an article for the (discontinued) SDJournal
+- 2015: [R-CodingStandard](https://github.com/richelbilderbeek/R-CodingStandard),
+  a coding standard for R that combines the advice of books, style guides and talks
+  ([read it](https://github.com/richelbilderbeek/R-CodingStandard/blob/master/R-CodingStandard.md),
+  [PDF](https://github.com/richelbilderbeek/R-CodingStandard/blob/master/R-CodingStandard.pdf))
 - Around 2010: [C++ articles](cpp_articles/README.md),
   about C++ Builder, Qt, Boost and Wt
 
