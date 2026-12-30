@@ -8,29 +8,29 @@ Start R Studio.
 
 Choose `File | New Project`
 
-![](FileNewProject.png)
+![](../../docs/r_presentations/package_development/FileNewProject.png)
 
 Choose `New Directory`
 
-![](FileNewProjectNewDirectory.png)
+![](../../docs/r_presentations/package_development/FileNewProjectNewDirectory.png)
 
 Choose `R Package`
 
-![](FileNewProjectNewDirectoryRpackage.png)
+![](../../docs/r_presentations/package_development/FileNewProjectNewDirectoryRpackage.png)
 
 Name the package, e.g. `magicr` and click 'Create Project'
 
-![](FileNewProjectNewDirectoryRpackageCreateProject.png)
+![](../../docs/r_presentations/package_development/FileNewProjectNewDirectoryRpackageCreateProject.png)
 
 You just created your first package:
 
-![](magicr.png)
+![](../../docs/r_presentations/package_development/magicr.png)
 
 ## Write the DESCRIPTION file
 
 The `DESCRIPTION` file needs to be fixed:
 
-![](description.png)
+![](../../docs/r_presentations/package_development/Description.png)
 
 Change it to:
 
@@ -56,11 +56,11 @@ code coverage.
 
 Go to the correct file: click on the 'R' folder:
 
-![](MagicrR.png)
+![](../../docs/r_presentations/package_development/MagicrR.png)
 
 Click the filename 'hello.R':
 
-![](MagicrRcontent.png)
+![](../../docs/r_presentations/package_development/MagicrRcontent.png)
 
 Change the content to e.g. this:
 
@@ -96,9 +96,9 @@ code coverage.
 
 Also, we will rename this file to `do_magic.R`:
 
-![](RenameBefore.png)
+![](../../docs/r_presentations/package_development/RenameBefore.png)
 
-![](Rename.png)
+![](../../docs/r_presentations/package_development/Rename.png)
 
 If it states that the file `hello.R` has been moved or
 renamed (and it has indeed), follow RStudio's suggestion
@@ -106,19 +106,19 @@ to close it.
 
 And it worked:
 
-![](RenameAfter.png)
+![](../../docs/r_presentations/package_development/RenameAfter.png)
 
 ## Add documentation
 
 Click 'Project Options | Build Tools':
 
-![](Roxygen.png)
+![](../../docs/r_presentations/package_development/Roxygen.png)
 
 Click 'Use Roxygen'.
 
 I like to let Roxygen rebuild everything at all times, but this is just personal:
 
-![](RoxygenWhat.png)
+![](../../docs/r_presentations/package_development/RoxygenWhat.png)
 
 Add the documentation like this:
 
@@ -154,11 +154,11 @@ do_magic <- function(x)
 
 Click 'Document (CTRL + SHIFT + D)'
 
-![](Document.png)
+![](../../docs/r_presentations/package_development/Document.png)
 
 Click 'Clean and Rebuild'
 
-![](CleanAndRebuild.png)
+![](../../docs/r_presentations/package_development/CleanAndRebuild.png)
 
 The take a look at the documentation of `do_magic`,
 by typing this in the console:
